@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Stanza</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header>
+    <button id="back" type="button" hidden>Songs</button>
+    <div id="now"></div>
+    <label class="midi">Piano
+      <select id="midi"></select>
+    </label>
+    <button id="smaller" type="button" aria-label="Smaller text">A−</button>
+    <button id="larger" type="button" aria-label="Larger text">A+</button>
+    <button id="full" type="button">Full screen</button>
+    <button id="edit" type="button" hidden>Chords</button>
+    <button id="report" type="button">Report a problem</button>
+  </header>
+  <p id="copied" role="status"></p>
+  <section id="find">
+    <h1>Stanza</h1>
+    <p id="piano-status" role="status"></p>
+    <p class="lead">Lyrics that follow the piano.</p>
+    <form id="search">
+      <input id="title" placeholder="Song" autocomplete="off" required>
+      <input id="artist" placeholder="Artist" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+    <p id="status" role="status"></p>
+    <div id="results"></div>
+  </section>
+  <section id="stage" hidden>
+    <div id="banner"></div>
+    <div id="page"></div>
+  </section>
+  <section id="editor" hidden>
+    <div class="editor-bar">
+      <button id="save-chords" type="button">Save chords</button>
+      <button id="clear-chords" type="button">Clear chords</button>
+      <button id="auto-chords" type="button">Use automatic</button>
+    </div>
+    <div id="rows"></div>
+  </section>
+  <script src="bundle.js"></script>
+</body>
+</html>
